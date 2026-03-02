@@ -1,0 +1,4 @@
+entre no site: https://www.basketball-reference.com/leagues/NBA_2026_per_game.html
+Share & Export->>> Get Excel Workbook(baixar e renomear como nba_stats e substituir o arquivo anterior)
+*** O SITE NAO PERMITE API AUTOMATICO POR ISSO QUE PRECISA SER MANUAL ***
+*** CASO CONSIGA FAZER O API ME FALE O CAMINHO ***

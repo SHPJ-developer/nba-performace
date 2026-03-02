@@ -1,0 +1,1 @@
+Criar uma pasta data dentro da pasta onde deseja rodar o nba.py e colocar o nba_stats.xls dentro de data
